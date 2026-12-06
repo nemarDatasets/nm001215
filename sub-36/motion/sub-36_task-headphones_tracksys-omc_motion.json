@@ -1,0 +1,12 @@
+{
+  "TaskName": "headphones",
+  "TaskDescription": "Standstill micromotion while listening to alternating silence and musical excerpts over headphones (497.5 s protocol inside 500 s 200 Hz Qualisys recording).",
+  "SamplingFrequency": 200.0,
+  "Manufacturer": "Qualisys",
+  "TrackingSystemName": "Qualisys OMC",
+  "POSChannelCount": 66,
+  "MotionChannelCount": 66,
+  "TrackedPointsCount": 22,
+  "RecordingDuration": 493.22,
+  "MissingValues": "n/a"
+}

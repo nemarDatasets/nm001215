@@ -1,0 +1,25 @@
+{
+  "Name": "Headphones\u2013Speakers: A multimodal dataset of human standstill and micromotion to music",
+  "Version": "1.0.0",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Agata Zelechowska",
+    "Victor E. Gonzalez-Sanchez",
+    "Alexander Refsum Jensenius"
+  ],
+  "EthicsApprovals": [
+    "The study obtained ethical approval from the Norwegian Centre for Research Data (NSD), under the project identification number 58546. The participants provided their written informed consent to participate in this study."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.3389/fpsyg.2020.00698"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.22040643",
+      "URL": "https://zenodo.org/records/22040643"
+    }
+  ],
+  "HowToAcknowledge": "Please cite Zelechowska, Gonzalez-Sanchez, Laeng & Jensenius (2020), Frontiers in Psychology (doi:10.3389/fpsyg.2020.00698) and Zenodo dataset doi:10.5281/zenodo.22040643."
+}

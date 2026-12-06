@@ -1,0 +1,19 @@
+{
+  "onset": {
+    "Description": "Segment onset relative to motion capture start.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Segment duration.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Audio condition (silence vs music)."
+  },
+  "stimulus_id": {
+    "Description": "Musical excerpt identifier (1-6, or n/a for silence)."
+  },
+  "stimulus_label": {
+    "Description": "Musical excerpt label (Andre, Metronome, Neelix1, Neelix2, Pysh, Rhythm)."
+  }
+}

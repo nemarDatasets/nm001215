@@ -1,0 +1,14 @@
+onset	duration	trial_type	stimulus_id	stimulus_label
+0.0	30.0	silence	n/a	n/a
+30.0	47.897	music	4	Neelix2
+77.897	30.0	silence	n/a	n/a
+107.897	47.467	music	3	Neelix1
+155.364	30.0	silence	n/a	n/a
+185.364	47.643	music	5	Pysh
+233.007	30.0	silence	n/a	n/a
+263.007	48.716	music	1	Andre
+311.723	30.0	silence	n/a	n/a
+341.723	47.91	music	2	Metronome
+389.633	30.0	silence	n/a	n/a
+419.633	47.91	music	6	Rhythm
+467.543	30.0	silence	n/a	n/a

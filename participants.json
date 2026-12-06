@@ -1,0 +1,16 @@
+{
+  "participant_id": {
+    "Description": "Anonymized participant identifier (S1-S42)."
+  },
+  "sex": {
+    "Description": "Self-reported sex (F/M)."
+  },
+  "age": {
+    "Description": "Self-reported age.",
+    "Units": "years"
+  },
+  "head_height_mm": {
+    "Description": "Median vertical height of head marker above floor.",
+    "Units": "mm"
+  }
+}
