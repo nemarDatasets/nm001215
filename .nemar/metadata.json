@@ -1,0 +1,94 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Agata Zelechowska": {
+      "orcid": "0000-0002-0592-0717",
+      "affiliations": [
+        {
+          "name": "RITMO Centre for Interdisciplinary Studies in Rhythm, Time and Motion & Department of Musicology, University of Oslo"
+        }
+      ]
+    },
+    "Victor E. Gonzalez-Sanchez": {
+      "orcid": "0000-0002-4988-2425",
+      "affiliations": [
+        {
+          "name": "RITMO Centre for Interdisciplinary Studies in Rhythm, Time and Motion & Department of Musicology, University of Oslo"
+        }
+      ]
+    },
+    "Alexander Refsum Jensenius": {
+      "orcid": "0000-0001-6171-8743",
+      "affiliations": [
+        {
+          "name": "RITMO Centre for Interdisciplinary Studies in Rhythm, Time and Motion & Department of Musicology, University of Oslo"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22040643",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fpsyg.2020.00698",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001215",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001215",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Headphones–Speakers: A multimodal dataset of human standstill and micromotion to music",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "motion"
+  ],
+  "resource_type_specific": "Motion Dataset",
+  "sizes": [
+    "4.83 GB (87 files)"
+  ],
+  "formats": [
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "A BIDS Motion dataset of whole-body optical motion capture recorded from 42 participants standing still while listening to musical excerpts. Music was presented over headphones in one condition and over loudspeakers in the other, yielding 86 recordings (about 11.9 hours) that capture standstill and spontaneous micromotion in response to music.",
+  "methods_description": "Whole-body motion was recorded at 200 Hz with a Qualisys optical motion capture system using 22 reflective markers (66 position channels, converted from mm to m). Participants stood while listening to musical excerpts over headphones (task-headphones) and loudspeakers (task-speakers). Playback segment timing was attached for 78 recordings with verified alignment.",
+  "keywords": [
+    {
+      "term": "motion capture"
+    },
+    {
+      "term": "micromotion"
+    },
+    {
+      "term": "standstill"
+    },
+    {
+      "term": "music listening"
+    },
+    {
+      "term": "headphones"
+    },
+    {
+      "term": "loudspeakers"
+    },
+    {
+      "term": "body movement"
+    }
+  ],
+  "source_hash": "cf9797bd0be127a9cb3fe82091dd31e5fc7c12bc32312c5143c3681b992ad77e"
+}
