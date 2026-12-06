@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Headphones–Speakers: A multimodal dataset of human standstill and micromotion to music",
+  "description": "A BIDS Motion dataset of whole-body optical motion capture recordings from 42 participants standing as still as possible while listening to silence and musical excerpts. Recordings were collected at 200 Hz with 22 reflective markers, in separate headphone and loudspeaker playback conditions. The dataset supports research on standstill, micromotion, and music-induced spontaneous body movement.",
+  "methods_description": "Qualisys Oqus optical motion capture at 200 Hz with 22 reflective markers (66 position channels, converted from mm to m). Participants stood still while listening to musical excerpts over headphones or loudspeakers. Playback segment timing is attached as events for 78 of the 86 recordings.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Agata Zelechowska": {
       "orcid": "0000-0002-0592-0717",
@@ -27,46 +32,6 @@
       ]
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.22040643",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.3389/fpsyg.2020.00698",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001215",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001215",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Headphones–Speakers: A multimodal dataset of human standstill and micromotion to music",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "motion"
-  ],
-  "resource_type_specific": "Motion Dataset",
-  "sizes": [
-    "4.83 GB (87 files)"
-  ],
-  "formats": [
-    ".json",
-    ".md",
-    ".tsv"
-  ],
-  "description": "A BIDS Motion dataset of whole-body optical motion capture recorded from 42 participants standing still while listening to musical excerpts. Music was presented over headphones in one condition and over loudspeakers in the other, yielding 86 recordings (about 11.9 hours) that capture standstill and spontaneous micromotion in response to music.",
-  "methods_description": "Whole-body motion was recorded at 200 Hz with a Qualisys optical motion capture system using 22 reflective markers (66 position channels, converted from mm to m). Participants stood while listening to musical excerpts over headphones (task-headphones) and loudspeakers (task-speakers). Playback segment timing was attached for 78 recordings with verified alignment.",
   "keywords": [
     {
       "term": "motion capture"
@@ -81,14 +46,49 @@
       "term": "music listening"
     },
     {
+      "term": "body movement"
+    },
+    {
       "term": "headphones"
     },
     {
       "term": "loudspeakers"
-    },
-    {
-      "term": "body movement"
     }
   ],
-  "source_hash": "cf9797bd0be127a9cb3fe82091dd31e5fc7c12bc32312c5143c3681b992ad77e"
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22040643",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fpsyg.2020.00698",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001215",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001215",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "Motion Dataset",
+  "modalities": [
+    "motion"
+  ],
+  "sizes": [
+    "4.83 GB (87 files)"
+  ],
+  "formats": [
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "source_hash": "e9d725de1e0656d2e292122acd65c43ba4b7d0104be2ceffeced898e2cc062c7"
 }
