@@ -1,6 +1,6 @@
 {
   "Name": "Headphones\u2013Speakers: A multimodal dataset of human standstill and micromotion to music",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
