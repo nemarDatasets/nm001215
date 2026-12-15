@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Headphones–Speakers: A multimodal dataset of human standstill and micromotion to music",
-  "description": "A BIDS Motion dataset of whole-body optical motion capture recordings from 42 participants standing as still as possible while listening to silence and musical excerpts. Recordings were collected at 200 Hz with 22 reflective markers, in separate headphone and loudspeaker playback conditions. The dataset supports research on standstill, micromotion, and music-induced spontaneous body movement.",
-  "methods_description": "Qualisys Oqus optical motion capture at 200 Hz with 22 reflective markers (66 position channels, converted from mm to m). Participants stood still while listening to musical excerpts over headphones or loudspeakers. Playback segment timing is attached as events for 78 of the 86 recordings.",
+  "description": "A BIDS Motion dataset of whole-body optical motion capture recordings from 42 participants standing as still as possible while listening to silence and musical excerpts. Recordings were made at 200 Hz with 22 reflective markers, under two playback conditions, headphones and loudspeakers, to examine effects on spontaneous body micromotion. The dataset comprises 86 recordings (about 11.9 hours), with segment events attached to 78 of them.",
+  "methods_description": "Qualisys Oqus optical motion capture at 200 Hz with 22 reflective markers (66 position channels) recorded participants standing still while listening to silence and musical excerpts over headphones or loudspeakers. Marker positions were converted from mm to m and organized in BIDS Motion format, with playback segment timing attached as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,13 +46,15 @@
       "term": "music listening"
     },
     {
-      "term": "body movement"
-    },
-    {
       "term": "headphones"
     },
     {
       "term": "loudspeakers"
+    },
+    {
+      "term": "Music",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
     }
   ],
   "related_identifiers": [
@@ -90,5 +92,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "e9d725de1e0656d2e292122acd65c43ba4b7d0104be2ceffeced898e2cc062c7"
+  "source_hash": "a8fe2c9e4c4d63233e3a1b179a427b98674b257000793535884dafc1d5f14df7"
 }
