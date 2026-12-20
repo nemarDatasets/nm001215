@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Headphones–Speakers: A multimodal dataset of human standstill and micromotion to music",
-  "description": "A BIDS Motion dataset of 200 Hz Qualisys whole-body optical motion-capture recordings from 42 participants standing still while listening to musical excerpts and silence. Recordings (86 in total, about 11.9 hours) were collected over headphones and over loudspeakers to examine effects of playback mode on spontaneous micromotion. Segment events are attached to 78 recordings; auxiliary breathing, balance-board, accelerometer, audio and questionnaire data from the upstream deposit are omitted.",
-  "methods_description": "Whole-body motion was recorded with a Qualisys Oqus optical system at 200 Hz using 22 reflective markers (66 position channels, converted from mm to m). Participants stood still while listening to silence and musical excerpts over headphones or loudspeakers. Playback segment timing was attached as events.",
+  "description": "A BIDS Motion dataset of whole-body optical motion capture recordings from 42 participants who stood still while listening to silence and musical excerpts. Music was presented over headphones or loudspeakers, enabling comparison of playback conditions for spontaneous body movement and micromotion. The release holds 86 recordings (about 11.9 hours) of 22 markers sampled at 200 Hz, with segment events attached where available.",
+  "methods_description": "Participants stood still while listening to musical excerpts and silence over headphones or loudspeakers. Movement was recorded with a Qualisys Oqus optical motion capture system at 200 Hz using 22 reflective markers (66 position channels, converted from mm to m). Playback segment timings were added as BIDS events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,13 +37,13 @@
       "term": "motion capture"
     },
     {
-      "term": "micromotion"
+      "term": "music"
     },
     {
       "term": "standstill"
     },
     {
-      "term": "music listening"
+      "term": "micromotion"
     },
     {
       "term": "headphones"
@@ -52,7 +52,7 @@
       "term": "loudspeakers"
     },
     {
-      "term": "BIDS Motion"
+      "term": "body movement"
     }
   ],
   "related_identifiers": [
@@ -91,5 +91,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "1c335efa1cbe79805afb589849df43f35f12be2a267ff26ebd5df2fa042f473d"
+  "source_hash": "12755e8af52ef5ddb3e9c16671c528db523900c81650fecc2d963999a2e75ba3"
 }
