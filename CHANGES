@@ -1,11 +1,16 @@
+1.0.4	2026-12-20
+  - Pinned SourceDatasets Version to 2.1.4 (Zenodo record 22040643 metadata version); README H1 confirmed equal to dataset Name.
+  - README: added key counts, a Directory layout section matching files on disk (86 motion recordings, 78 events files, no scans files), an explicit note that mocap_data and metadata/segments.tsv are inside the upstream Zenodo archive, and a one-sentence explanation of why the companion paper has four authors while Authors lists three.
+  - Added LICENSE with the official CC-BY-4.0 legal code.
+
 1.0.3	2026-12-20
   - Release contains 86 Qualisys motion-capture recordings, 78 with segment events; clarified motion-capture-only scope in README and reconciled HowToAcknowledge vs Authors.
 
 1.0.2	2026-12-15
   - Verified BIDS metadata for publication.
 
-1.0.1 2026-12-06
+1.0.1	2026-12-06
   - Add explicit dataset scope, condition label key, and CC-BY-4.0 summary to README.
 
-1.0.0 2026-12-06
+1.0.0	2026-12-06
   - Initial BIDS Motion conversion from Zenodo record 22040643 (CC-BY-4.0).

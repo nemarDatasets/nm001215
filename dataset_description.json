@@ -1,6 +1,6 @@
 {
   "Name": "Headphones\u2013Speakers: A multimodal dataset of human standstill and micromotion to music",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -18,7 +18,8 @@
   "SourceDatasets": [
     {
       "DOI": "doi:10.5281/zenodo.22040643",
-      "URL": "https://zenodo.org/records/22040643"
+      "URL": "https://zenodo.org/records/22040643",
+      "Version": "2.1.4"
     }
   ],
   "HowToAcknowledge": "Please cite Zelechowska, Gonzalez-Sanchez, Laeng & Jensenius (2020), Frontiers in Psychology (doi:10.3389/fpsyg.2020.00698) and Zenodo dataset doi:10.5281/zenodo.22040643 (the companion paper includes co-author Bruno Laeng, whereas the Zenodo dataset record lists the 3 dataset authors in Authors)."
