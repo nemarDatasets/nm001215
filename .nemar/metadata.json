@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Headphones–Speakers: A multimodal dataset of human standstill and micromotion to music",
-  "description": "A BIDS Motion dataset of whole-body optical motion capture recordings from 42 participants standing as still as possible while listening to silence and musical excerpts. Recordings were made at 200 Hz with 22 reflective markers, under two playback conditions, headphones and loudspeakers, to examine effects on spontaneous body micromotion. The dataset comprises 86 recordings (about 11.9 hours), with segment events attached to 78 of them.",
-  "methods_description": "Qualisys Oqus optical motion capture at 200 Hz with 22 reflective markers (66 position channels) recorded participants standing still while listening to silence and musical excerpts over headphones or loudspeakers. Marker positions were converted from mm to m and organized in BIDS Motion format, with playback segment timing attached as events.",
+  "description": "A BIDS Motion dataset of 200 Hz Qualisys whole-body optical motion-capture recordings from 42 participants standing still while listening to musical excerpts and silence. Recordings (86 in total, about 11.9 hours) were collected over headphones and over loudspeakers to examine effects of playback mode on spontaneous micromotion. Segment events are attached to 78 recordings; auxiliary breathing, balance-board, accelerometer, audio and questionnaire data from the upstream deposit are omitted.",
+  "methods_description": "Whole-body motion was recorded with a Qualisys Oqus optical system at 200 Hz using 22 reflective markers (66 position channels, converted from mm to m). Participants stood still while listening to silence and musical excerpts over headphones or loudspeakers. Playback segment timing was attached as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -52,9 +52,7 @@
       "term": "loudspeakers"
     },
     {
-      "term": "Music",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009146"
+      "term": "BIDS Motion"
     }
   ],
   "related_identifiers": [
@@ -66,7 +64,7 @@
     {
       "identifier": "10.3389/fpsyg.2020.00698",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001215",
@@ -90,7 +88,8 @@
   "formats": [
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "a8fe2c9e4c4d63233e3a1b179a427b98674b257000793535884dafc1d5f14df7"
+  "source_hash": "1c335efa1cbe79805afb589849df43f35f12be2a267ff26ebd5df2fa042f473d"
 }
