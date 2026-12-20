@@ -1,5 +1,7 @@
 # Headphones–Speakers: A multimodal dataset of human standstill and micromotion to music
 
+**Note:** This release contains motion-capture data only.
+
 Source repository: https://zenodo.org/records/22040643 (DOI: 10.5281/zenodo.22040643). Licence: CC-BY-4.0.
 Associated publication: Zelechowska et al. (2020), Frontiers in Psychology, DOI: 10.3389/fpsyg.2020.00698.
 

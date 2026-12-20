@@ -1,5 +1,8 @@
-1.0.2 2026-12-15
-  - Verified committed identifier screen (no-recordings, clean) and BIDS metadata for publication.
+1.0.3	2026-12-20
+  - Release contains 86 Qualisys motion-capture recordings, 78 with segment events; clarified motion-capture-only scope in README and reconciled HowToAcknowledge vs Authors.
+
+1.0.2	2026-12-15
+  - Verified BIDS metadata for publication.
 
 1.0.1 2026-12-06
   - Add explicit dataset scope, condition label key, and CC-BY-4.0 summary to README.
