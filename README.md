@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001215-blue)](https://doi.org/10.82901/nemar.nm001215)
+
 # Headphones–Speakers: A multimodal dataset of human standstill and micromotion to music
 
 **Note:** This release contains motion-capture data only. It contains no audio, no accelerometer, no breathing-belt, no balance-board and no questionnaire data.
